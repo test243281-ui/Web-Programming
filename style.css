@@ -1,0 +1,139 @@
+.color-1{
+    background-color: #17172d;
+}
+.color-2{
+    background-color: #344c61;
+}
+.color-3{
+    background-color: #c97800;
+}
+.color-4{
+    background-color: #2989bd;
+}
+.color-5{
+    background-color: #23ad60;
+}
+.color-6{
+    background-color: #e84c3d;
+}
+.color-7{
+    background-color: #ffdc99;
+}
+
+body{
+    margin: 0;
+ 
+}
+
+.header{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+.title{
+    font-size: 20px;
+    font-weight: bold;
+}
+.tabs{
+    display: flex;
+    gap: 30px;
+    font-size: 14px;
+}
+.login-section{
+    display: flex;
+}
+.logout-btn{
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 18px;
+}
+
+.main-body{
+    min-height: 80vh;
+    background-color: #f2f2f2;
+    padding: 30px;
+}
+
+.stats{
+    display: flex;
+    gap: 20px;
+}
+.stat{
+    width: 22%;
+    padding: 20px;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+}
+.stat-num{
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.complaint-info{
+    display: flex;
+    gap: 20px;
+}
+.form{
+    width: 30%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+.complaints{
+    width: 66%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+.panel-title{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.input-fields{
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+.submit-btn{
+    width: 100%;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px;
+}
+
+.complaint-grid{
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 1.5fr 1.5fr;
+    align-items: center;
+    padding: 12px 10px;
+    font-size: 13px;
+}
+.head-cell{
+    font-weight: bold;
+    color: #444;
+}
+.badge{
+    color: white;
+    font-size: 11px;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+.footer{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 13px;
+}

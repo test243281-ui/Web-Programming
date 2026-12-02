@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Hostel Complaint Portal</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="header color-1">
+            <div class="title">Hostel Complaint Portal</div>
+            <div class="tabs">
+                <div>Dashboard</div>
+                <div>New Complaint</div>
+                <div>My Complaints</div>
+                <div>Notices</div>
+            </div>
+            <div class="login-section">
+                <button class="logout-btn color-6">Logout</button>
+            </div>
+        </div>
+
+        <div class="main-body">
+            <div class="stats">
+                <div class="stat color-2">
+                    Total Complaints
+                    <br>
+                    <div class="stat-num">12</div>
+                </div>
+                <div class="stat color-3">
+                    Pending
+                    <br>
+                    <div class="stat-num">4</div>
+                </div>
+                <div class="stat color-4">
+                    In Progress
+                    <br>
+                    <div class="stat-num">3</div>
+                </div>
+                <div class="stat color-5">
+                    Resolved
+                    <br>
+                    <div class="stat-num">5</div>
+                </div>
+            </div>
+            <br>
+
+            <div class="complaint-info">
+                <div class="form">
+                    <div class="panel-title">Submit a Complaint</div>
+                    <input class="input-fields" type="text" placeholder="Room Number">
+                    <br>
+                    <br>
+                    <select class="input-fields">
+                        <option>Select Category</option>
+                        <option>Electrical</option>
+                        <option>Internet</option>
+                        <option>Plumbing</option>
+                        <option>Furniture</option>
+                    </select>
+                    <br>
+                    <br>
+                    <textarea class="input-fields" rows="4" placeholder="Describe the issue"></textarea>
+                    <br>
+                    <br>
+                    <button class="submit-btn color-1">Submit Complaint</button>
+                </div>
+
+                <div class="complaints">
+                    <div class="panel-title">My Complaints</div>
+
+                    <div class="complaint-grid">
+                        <div class="head-cell">ID</div>
+                        <div class="head-cell">Category</div>
+                        <div class="head-cell">Date</div>
+                        <div class="head-cell">Status</div>
+                    </div>
+
+                    <div class="complaint-grid">
+                        <div>#C101</div>
+                        <div>Electrical</div>
+                        <div>Aug 10, 2026</div>
+                        <div><span class="badge color-3">Pending</span></div>
+                    </div>
+                    <div class="complaint-grid color-7">
+                        <div>#C102</div>
+                        <div>Internet</div>
+                        <div>Aug 08, 2026</div>
+                        <div><span class="badge color-4">In Progress</span></div>
+                    </div>
+                    <div class="complaint-grid">
+                        <div>#C103</div>
+                        <div>Plumbing</div>
+                        <div>Aug 02, 2026</div>
+                        <div><span class="badge color-5">Resolved</span></div>
+                    </div>
+                    <div class="complaint-grid color-7">
+                        <div>#C104</div>
+                        <div>Furniture</div>
+                        <div>Jul 28, 2026</div>
+                        <div><span class="badge color-5">Resolved</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer color-1">
+            &copy; 2026 UIU Hostel Complaint Portal. All rights reserved.
+        </div>
+    </body>
+</html>
